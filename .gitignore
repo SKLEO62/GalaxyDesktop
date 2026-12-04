@@ -1,0 +1,14 @@
+# User/session data
+WebView2/
+settings.json
+custom.css
+logs/
+*.log
+
+# Local files
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+Desktop.ini
