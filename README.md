@@ -4,12 +4,12 @@
 
 # GALAXY DESKTOP
 
-**Твой мир Galaxy. Теперь на рабочем столе Windows.**
+**Общайся, знакомься и возвращайся в Galaxy прямо с рабочего стола Windows.**
 
 Неофициальная desktop-оболочка для официального веб-клиента Galaxy.
 
 <p>
-  <a href="https://github.com/SKLEO62/GalaxyDesktop/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/DOWNLOAD-v1.0.0-7567F8?style=for-the-badge&logo=windows&logoColor=white" alt="Download v1.0.0"></a>
+  <a href="https://github.com/SKLEO62/GalaxyDesktop/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/DOWNLOAD-v1.0.0-62C642?style=for-the-badge&logo=windows&logoColor=white" alt="Download v1.0.0"></a>
   <a href="https://github.com/SKLEO62/GalaxyDesktop/releases"><img src="https://img.shields.io/badge/RELEASE-PREVIEW-00B8D9?style=for-the-badge" alt="Pre-release"></a>
   <a href="https://github.com/SKLEO62/GalaxyDesktop/issues"><img src="https://img.shields.io/badge/SUPPORT-GITHUB-242938?style=for-the-badge&logo=github" alt="GitHub Issues"></a>
 </p>
@@ -29,7 +29,7 @@
 
 ## ✦ Знакомый Galaxy. Другой формат.
 
-Galaxy Desktop открывает официальный веб-клиент Galaxy в отдельном окне Windows и добавляет desktop-возможности: системный трей, управление окном, локальные настройки и инструменты уведомлений.
+Galaxy Desktop открывает официальный веб-клиент Galaxy в отдельном окне Windows и добавляет desktop-возможности: системный трей, управление окном, локальные настройки и инструменты уведомлений. Визуальное оформление страницы проекта использует светлую основу и зелёные акценты, отсылающие к публичному сайту Galaxy, но не выдаёт проект за официальный продукт MobStudio.
 
 Сам сервис Galaxy («Галактика знакомств») — виртуальный мир общения, знакомств и развлечений. Согласно официальному FAQ, он появился в 2007 году. Здесь есть персонажи, планеты-чаты, личные сообщения, питомцы, кланы, игры и события.
 
@@ -97,7 +97,7 @@ Galaxy Desktop открывает официальный веб-клиент Gal
 **Предварительный релиз · 4 декабря 2026 года**
 
 <a href="https://github.com/SKLEO62/GalaxyDesktop/releases/tag/v1.0.0">
-  <img src="https://img.shields.io/badge/ОТКРЫТЬ_СТРАНИЦУ_РЕЛИЗА-7567F8?style=for-the-badge&logo=github&logoColor=white" alt="Открыть релиз">
+  <img src="https://img.shields.io/badge/ОТКРЫТЬ_СТРАНИЦУ_РЕЛИЗА-62C642?style=for-the-badge&logo=github&logoColor=white" alt="Открыть релиз">
 </a>
 
 </div>
